@@ -175,7 +175,7 @@ function drawOverlay(c, s) {
     rr(c, 426, 530, 300, 58, 16, '#c96f2e');
     txt(c, 'START THE DAY  (Enter)', cx, 560, 23, '#fff7e8', 'center', 900);
   } else if (s.screen === 'clear' || s.screen === 'win') {
-    txt(c, s.screen === 'win' ? 'FIVE DAYS, ALL ACCOUNTED FOR' : 'DAY COMPLETE', cx, 210, 38, '#51e08a', 'center', 900);
+    txt(c, s.screen === 'win' ? 'FIVE DAYS, ALL ACCOUNTED FOR' : 'DAY COMPLETE', cx, 210, s.screen === 'win' ? 31 : 38, '#51e08a', 'center', 900);
     txt(c, `${LEVELS[s.level].name}  ${LEVELS[s.level].dawn} -> ${LEVELS[s.level].dusk}`, cx, 262, 24, INK, 'center', 700);
     txt(c, `Level score ${s.levelScore} · Total ${s.score} · Best combo x${Math.max(1, s.bestCombo)}`, cx, 316, 22, DIM, 'center', 600);
     wrap(c, s.screen === 'win'
